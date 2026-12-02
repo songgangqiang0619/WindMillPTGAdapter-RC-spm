@@ -9,14 +9,14 @@ let package = Package(
         .library(name: "PTGAdapter", targets: ["ToBidPTGIntegration"])
     ],
     dependencies: [
-        .package(url: "https://github.com/songgangqiang0619/WindMillSDK-RC-spm.git", exact: "5.11.1"),
+        .package(url: "https://github.com/songgangqiang0619/WindMillSDK-RC-spm.git", exact: "5.11.3"),
         .package(url: "https://gitee.com/junche/ptgad-sdk.git", exact: "3.0.27")
     ],
     targets: [
         .binaryTarget(
             name: "WindMillPTGAdapter",
-            url: "https://sdkres.sigmob.cn/ToBid/ios/spm/qa/5.11.0-rc.1/3a7d06f3ddd757b1/WindMillPTGAdapter.xcframework.zip",
-            checksum: "74a317b9f154fcc0493bdf795a89db4c464d39765200751475cfaf8129169e49"
+            url: "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/60b22268e1fa5175e6a4116d15aa458ac52d71f7323e61b0c46535604edb3f3c/WindMillPTGAdapter.xcframework.zip",
+            checksum: "60b22268e1fa5175e6a4116d15aa458ac52d71f7323e61b0c46535604edb3f3c"
         ),
         .target(name: "ToBidPTGIntegration", dependencies: [
             .target(name: "WindMillPTGAdapter"),
