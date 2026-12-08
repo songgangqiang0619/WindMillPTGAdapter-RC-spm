@@ -1,5 +1,5 @@
 # WindMillPTGAdapter-RC-spm
 
-RC tag `5.12.0` · Product `PTGAdapter`.
+RC tag `5.12.1` · Product `PTGAdapter`.
 
-Compatibility entry point. New integrations select PTGAdapter in the Core package instead.
+Includes the ToBid adapter binary; pulls ToBidSDK `5.12.1` and the official ad network SDK as dependencies.
