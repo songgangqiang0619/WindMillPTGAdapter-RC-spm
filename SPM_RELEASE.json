@@ -4,16 +4,16 @@
     "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/c459346c4eac3e4988a21cb2010784070b3c03742061e7a468e67786a56a626e/WindMillPTGAdapter.xcframework.zip",
     "filename": "WindMillPTGAdapter.xcframework.zip",
     "files": {
-      "Package.swift": "79c50ebb0bbe26879f4311eaf83bb785ef00b42d8de33f041a77481aa58d29ef",
+      "Package.swift": "dd47e237b14592cd32125a0c744678847967f7c6c1faaba314f65c4c822b52b3",
       "Sources/PTGAdapterSupport/Support.swift": "e3193fd3f8ba6d3d92f1097a2e7fe6ba609ef11c12000c27d57f943734ace8ec"
     },
     "product": "PTGAdapter",
     "repo": "WindMillPTGAdapter-RC-spm",
     "sha256": "c459346c4eac3e4988a21cb2010784070b3c03742061e7a468e67786a56a626e",
-    "tag": "5.12.1",
+    "tag": "5.12.2",
     "url": "https://github.com/songgangqiang0619/WindMillPTGAdapter-RC-spm.git"
   },
-  "plan_sha256": "1b6b717b85c32c888792131951d8cede2d77851c1d2116bef7a3529cf4372bd7",
+  "plan_sha256": "261563cd5b90a0fa47cf50e0d23bd35c0f9d1b2139656b467d2711e3530f35b3",
   "sdk_version": "5.12.0",
   "source_commit": "8e07d620bec9418ea837bc7082a3f15e014fb9f6",
   "status": "rc"

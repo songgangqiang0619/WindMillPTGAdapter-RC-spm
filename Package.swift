@@ -8,7 +8,7 @@ let package = Package(
         .library(name: "PTGAdapter", targets: ["PTGAdapterSupport"])
     ],
     dependencies: [
-        .package(url: "https://github.com/songgangqiang0619/WindMillSDK-RC-spm.git", exact: "5.12.1"),
+        .package(url: "https://github.com/songgangqiang0619/WindMillSDK-RC-spm.git", exact: "5.12.2"),
         .package(url: "https://gitee.com/junche/ptgad-sdk.git", exact: "3.0.27")
     ],
     targets: [
