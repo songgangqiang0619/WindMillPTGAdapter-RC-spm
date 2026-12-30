@@ -1,20 +1,20 @@
 {
   "package": {
     "arm64_simulator": false,
-    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/53c2eb0a9f41aa6310ad8e91a1f6b62495a5f94bbbbecd244fa3b1c4124bb33e/WindMillPTGAdapter.xcframework.zip",
+    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/f88d7863ca09ab2e7100a049a6a1116f72e3b4828f17f3b97c42fc424bcee505/WindMillPTGAdapter.xcframework.zip",
     "filename": "WindMillPTGAdapter.xcframework.zip",
     "files": {
-      "Package.swift": "64afb98a288f8f83f0ee02940710e8cb04d2cb2a0db501c4958b75ac2278eca5",
+      "Package.swift": "df4509c0a67765221209ac2f7419cb203bbd6ac3d07180b2a6660e2c529d464e",
       "Sources/PTGAdapterSupport/Support.swift": "e3193fd3f8ba6d3d92f1097a2e7fe6ba609ef11c12000c27d57f943734ace8ec"
     },
     "product": "PTGAdapter",
-    "repo": "WindMillPTGAdapter-RC-spm",
-    "sha256": "53c2eb0a9f41aa6310ad8e91a1f6b62495a5f94bbbbecd244fa3b1c4124bb33e",
-    "tag": "5.12.3",
-    "url": "https://github.com/songgangqiang0619/WindMillPTGAdapter-RC-spm.git"
+    "repo": "WindMillPTGAdapter-RC",
+    "sha256": "f88d7863ca09ab2e7100a049a6a1116f72e3b4828f17f3b97c42fc424bcee505",
+    "tag": "5.12.4",
+    "url": "https://github.com/songgangqiang0619/WindMillPTGAdapter-RC.git"
   },
-  "plan_sha256": "dbe60f9f8710926539650e07405d1c9753ad4eb901e2c6d2350ff6a5499de35a",
+  "plan_sha256": "85f5fa325bb011bb304cc11df35a8e2c17b67c583874c8e98a0daeb0af601ab1",
   "sdk_version": "5.12.1",
-  "source_commit": "798dce52cd6521b74353ac69c985fe3240157032",
+  "source_commit": "03c1d2b9d6b4869e7c22c639b49d0db62e72f54f",
   "status": "rc"
 }
